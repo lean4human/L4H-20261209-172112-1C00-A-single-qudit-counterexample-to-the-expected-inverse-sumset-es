@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-172112-1C00-A-single-qudit-counterexample-to-the-expected-inverse-sumset-es",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Setting: $d$ an odd prime, $s,t\\in\\mathbb F_d\\setminus\\{0\\}$ with $s^2+t^2=1$, $U_{s,t}|i,j\\rangle=|si+tj,-ti+sj\\rangle$, and $\\rho\\boxtimes\\sigma=\\mathrm{Tr}_2[U_{s,t}(\\rho\\otimes\\sigma)U_{s,t}^*]$. $S$ is von Neumann entropy (natural log), $D(\\rho\\Vert\\sigma)=\\mathrm{Tr}\\rho(\\log\\rho-\\log\\sigma)$ when $\\mathrm{supp}\\rho\\subseteq\\mathrm{supp}\\sigma$ and $+\\infty$ otherwise. With $\\omega=e^{2\\pi i/d}$, $w(p,q)=\\omega^{-pq/2}Z^pX^q$ and $\\Xi_\\rho(p,q)=\\mathrm{Tr}(\\rho\\,w(-p,-q))$, the mean state is $\\mathcal M(\\rho)=d^{-1}\\sum_{|\\Xi_\\rho(x)|=1}\\Xi_\\rho(x)w(x)$, $R=\\mathrm{rank}\\,\\mathcal M(\\rho)$, $\\mathrm{MG}(\\rho)=1-\\max_{0<|\\Xi_\\rho(x)|<1}|\\Xi_\\rho(x)|$ (0 if the set is empty), $\\lambda=(1-\\mathrm{MG})^2$, $\\delta_q[\\rho]=\\exp(S(\\rho\\boxtimes\\rho)-S(\\rho))$. The expected estimate (58), for $1<\\delta_q[\\rho]\\le C$, reads $D(\\rho\\Vert\\mathcal M(\\rho))\\le\\frac{\\log R}{\\log R-\\log[1+\\lambda(R\\,\\mathrm{Tr}\\rho^2-1)]}\\log C$. Take $d=7$, $s=t=2$ (so $s^2+t^2=8=1$ in $\\mathbb F_7$), $\\rho=\\tfrac12(|0\\rangle\\langle0|+|1\\rangle\\langle1|)$, $C=\\sqrt2$. Then $1<\\delta_q[\\rho]\\le\\sqrt2$; $D(\\rho\\Vert\\mathcal M(\\rho))=\\log(7/2)$; for every $\\ell\\in[0,1]$ the right-hand side of (58) with $\\lambda$ replaced by $\\ell$ is at most $\\tfrac12\\log 7$; and $\\log(7/2)>\\tfrac12\\log7$. Hence (58) fails for this $\\rho$ and $C$.",
+          "title": "A single-qudit counterexample to the expected inverse sumset estimate",
+          "value": "Bu, Gu and Jaffe (Remark 45, eq. (58) of arXiv:2401.14385v3) expected a mixed-state quantum inverse sumset estimate: small quantum doubling $\\delta_q[\\rho]\\le C$ should force $\\rho$ to be close, in relative entropy, to its mean state, with a bound proportional to $\\log C$. Whether such an estimate is true is a natural test of the quantum Ruzsa-divergence framework for magic.\n\nThe proof computes $\\rho\\boxtimes\\rho=\\frac14|0\\rangle\\langle0|+\\frac12|2\\rangle\\langle2|+\\frac14|4\\rangle\\langle4|$, giving $\\delta_q=\\sqrt2$, and shows $\\mathcal M(\\rho)=I_7/7$, so $R=7$ and $D=\\log(7/2)$. With $\\mathrm{Tr}\\rho^2=1/2$ and $\\lambda=\\cos^2(\\pi/7)\\in[0,1]$ the proposed bound is at most $\\tfrac12\\log7<\\log(7/2)$. The obstruction is already classical, since $\\rho$ is diagonal."
+        },
+        "zh": {
+          "statement": "设定:$d$ 为奇素数,$s,t\\in\\mathbb F_d\\setminus\\{0\\}$ 且 $s^2+t^2=1$,$U_{s,t}|i,j\\rangle=|si+tj,-ti+sj\\rangle$,$\\rho\\boxtimes\\sigma=\\mathrm{Tr}_2[U_{s,t}(\\rho\\otimes\\sigma)U_{s,t}^*]$。$S$ 为冯·诺依曼熵(自然对数);当 $\\mathrm{supp}\\rho\\subseteq\\mathrm{supp}\\sigma$ 时 $D(\\rho\\Vert\\sigma)=\\mathrm{Tr}\\rho(\\log\\rho-\\log\\sigma)$,否则为 $+\\infty$。取 $\\omega=e^{2\\pi i/d}$,$w(p,q)=\\omega^{-pq/2}Z^pX^q$,$\\Xi_\\rho(p,q)=\\mathrm{Tr}(\\rho\\,w(-p,-q))$,则均值态 $\\mathcal M(\\rho)=d^{-1}\\sum_{|\\Xi_\\rho(x)|=1}\\Xi_\\rho(x)w(x)$,$R=\\mathrm{rank}\\,\\mathcal M(\\rho)$,$\\mathrm{MG}(\\rho)=1-\\max_{0<|\\Xi_\\rho(x)|<1}|\\Xi_\\rho(x)|$(该集合为空时取 0),$\\lambda=(1-\\mathrm{MG})^2$,$\\delta_q[\\rho]=\\exp(S(\\rho\\boxtimes\\rho)-S(\\rho))$。预期估计 (58)(当 $1<\\delta_q[\\rho]\\le C$ 时)为 $D(\\rho\\Vert\\mathcal M(\\rho))\\le\\frac{\\log R}{\\log R-\\log[1+\\lambda(R\\,\\mathrm{Tr}\\rho^2-1)]}\\log C$。取 $d=7$,$s=t=2$(在 $\\mathbb F_7$ 中 $s^2+t^2=8=1$),$\\rho=\\tfrac12(|0\\rangle\\langle0|+|1\\rangle\\langle1|)$,$C=\\sqrt2$。则 $1<\\delta_q[\\rho]\\le\\sqrt2$;$D(\\rho\\Vert\\mathcal M(\\rho))=\\log(7/2)$;对每个 $\\ell\\in[0,1]$,把 (58) 中 $\\lambda$ 换成 $\\ell$ 后的右端至多为 $\\tfrac12\\log 7$;且 $\\log(7/2)>\\tfrac12\\log7$。因此 (58) 对该 $\\rho$ 与 $C$ 不成立。",
+          "title": "预期逆和集估计的单量子 d 能级反例",
+          "value": "Bu、Gu 与 Jaffe(arXiv:2401.14385v3 之 Remark 45,式 (58))预期存在混合态量子逆和集估计:量子倍增常数小($\\delta_q[\\rho]\\le C$)应迫使 $\\rho$ 在相对熵意义下接近其均值态,且界与 $\\log C$ 成正比。该估计是否成立,是检验量子 Ruzsa 散度(用于刻画魔术资源)框架的自然问题。\n\n证明先算出 $\\rho\\boxtimes\\rho=\\frac14|0\\rangle\\langle0|+\\frac12|2\\rangle\\langle2|+\\frac14|4\\rangle\\langle4|$,得 $\\delta_q=\\sqrt2$,并证明 $\\mathcal M(\\rho)=I_7/7$,故 $R=7$,$D=\\log(7/2)$。再由 $\\mathrm{Tr}\\rho^2=1/2$、$\\lambda=\\cos^2(\\pi/7)\\in[0,1]$,所提界至多为 $\\tfrac12\\log7<\\log(7/2)$。该障碍在经典(对角)态上已出现。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 4225..4534 sha256 eb7d607faa85265bce37fe3b36dac7457f1a855a74dcd584fe9af38b8c59b079; quote_2: bytes 3155..3210 sha256 0d77e1d1a641dfc3fedabb949622aa43bcf130d5b8aa7287f4b6c737120855a2",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23885950\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23885951\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 11530, \"sha256\": \"80a80ddb1885b50e1da525787c20ee0f8bf4f2517806abcedbac96de8c4131ac\", \"url\": \"/api/v1/collected-papers/bu-gu-jaffe-2025-mixed-state-inverse-sumset/files/source?version=2\"}, \"work\": \"bu-gu-jaffe-2025-mixed-state-inverse-sumset\"}",
+        "revision": "c124b3ac8cafdcca06e0d8ea52777ba55d078057",
+        "sha256": "ae4276eb80e9192ff9c9bc6070edc2bba01f0454e3cc37ac42617432fdb65ef2"
+      },
+      "state": "preparing",
+      "target_digest": "8ef07b5c4bad5507f2c62f94c32d883ed6c238a56cc055e583fc7c7520d3386a"
+    }
+  }
 }
