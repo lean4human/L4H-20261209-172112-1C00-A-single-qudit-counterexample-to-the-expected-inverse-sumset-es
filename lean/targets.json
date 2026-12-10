@@ -24,6 +24,30 @@
           "value": "Bu、Gu 与 Jaffe(arXiv:2401.14385v3 之 Remark 45,式 (58))预期存在混合态量子逆和集估计:量子倍增常数小($\\delta_q[\\rho]\\le C$)应迫使 $\\rho$ 在相对熵意义下接近其均值态,且界与 $\\log C$ 成正比。该估计是否成立,是检验量子 Ruzsa 散度(用于刻画魔术资源)框架的自然问题。\n\n证明先算出 $\\rho\\boxtimes\\rho=\\frac14|0\\rangle\\langle0|+\\frac12|2\\rangle\\langle2|+\\frac14|4\\rangle\\langle4|$,得 $\\delta_q=\\sqrt2$,并证明 $\\mathcal M(\\rho)=I_7/7$,故 $R=7$,$D=\\log(7/2)$。再由 $\\mathrm{Tr}\\rho^2=1/2$、$\\lambda=\\cos^2(\\pi/7)\\in[0,1]$,所提界至多为 $\\tfrac12\\log7<\\log(7/2)$。该障碍在经典(对角)态上已出现。"
         }
       },
+      "review": {
+        "boundary_cases": "Endpoints $\\ell=0$ and $\\ell=1$ included. In fact $\\delta_q[\\rho]=\\sqrt2$ exactly, so $C=\\sqrt2$ is the equality endpoint of $\\delta_q\\le C$.",
+        "correspondence": {
+          "conclusion": "(i) $1<\\delta_q[\\rho]\\le\\sqrt2$, so (58)'s hypothesis holds at $C=\\sqrt2$; (ii) (58) fails: $D(\\rho\\Vert\\mathcal M(\\rho))>\\mathrm{RHS}(\\lambda,\\sqrt2)$; (iii) for every $\\ell\\in[0,1]$, $\\mathrm{RHS}(\\ell,\\sqrt2)\\le\\frac12\\log7$; (iv) $D(\\rho\\Vert\\mathcal M(\\rho))=\\log(7/2)$; (v) $\\log(7/2)>\\frac12\\log7$.",
+          "correspondence": "All definitions follow §1 of the note. The Weyl operator `ω^{-p·q·2⁻¹} ω^{p·a}[a=b+q]` is the matrix of ω^{-pq/2}Z^pX^q. `charFun ρ x = Tr(ρ w(-x))` is the source's Ξ_ρ. `meanState` is the inversion formula d^{-n}Σ Ξ(x)w(x) keeping only coefficients of modulus one, which is valid because w(-x)=w(x)^* and the Weyl operators are HS-orthogonal with norm d^n. `convU` is the permutation |i,j⟩↦|si+tj,-ti+sj⟩. `qconv` is the partial trace over the second factor, and MG, λ, R, δ_q and rhs58 match the displayed formulas. The proposition conjoins exactly what the theorem asserts. First, the hypothesis of (58) holds at C=√2 (1<δ, δ≤√2). Second, (58) fails with the actual λ. Third, the RHS is ≤ ½log7 for every ℓ∈[0,1]. Fourth, D=log(7/2). Fifth, ½log7<log(7/2). No assumption is added or dropped, and the values are all true by the note's computation, so the statement is neither vacuous nor trivially false.",
+          "definitions": "All conventions are from §1 of the note (following BGJ). Qudit dimension $d$ (odd prime), $s,t\\in\\mathbb F_d\\setminus\\{0\\}$ with $s^2+t^2=1$. $U_{s,t}|i,j\\rangle=|si+tj,-ti+sj\\rangle$ and $\\rho\\boxtimes_{s,t}\\sigma=\\mathrm{Tr}_2[U_{s,t}(\\rho\\otimes\\sigma)U_{s,t}^*]$. $S(\\rho)=-\\mathrm{Tr}\\rho\\log\\rho$ (natural log, $0\\log0=0$). $D(\\rho\\Vert\\sigma)=\\mathrm{Tr}\\rho(\\log\\rho-\\log\\sigma)$ if $\\mathrm{supp}\\rho\\subseteq\\mathrm{supp}\\sigma$, else $+\\infty$. $Z|j\\rangle=\\omega^j|j\\rangle$, $X|j\\rangle=|j+1\\rangle$, $\\omega=e^{2\\pi i/d}$, $w(p,q)=\\omega^{-pq/2}Z^pX^q$ (with $1/2$ meaning $2^{-1}\\in\\mathbb F_d$); characteristic function $\\Xi_\\rho(p,q)=\\mathrm{Tr}(\\rho\\,w(-p,-q))$. Mean state $\\mathcal M(\\rho)=d^{-1}\\sum_{|\\Xi_\\rho(x)|=1}\\Xi_\\rho(x)w(x)$ (retain exactly the characteristic coefficients of modulus one). $R(\\rho)=\\mathrm{rank}\\,\\mathcal M(\\rho)$; $\\mathrm{MG}(\\rho)=1-\\max_{0<|\\Xi_\\rho(x)|<1}|\\Xi_\\rho(x)|$ ($=0$ if the set is empty); $\\lambda=(1-\\mathrm{MG}(\\rho))^2$; $\\delta_q[\\rho]=\\exp(S(\\rho\\boxtimes\\rho)-S(\\rho))$. The expected estimate (BGJ 58), when $1<\\delta_q[\\rho]\\le C$: $D(\\rho\\Vert\\mathcal M(\\rho))\\le \\frac{\\log R}{\\log R-\\log[1+\\lambda(R\\,\\mathrm{Tr}\\rho^2-1)]}\\log C$.",
+          "hypotheses": "None beyond the explicit choice $d=7$, $s=t=2$, $\\rho$ as above, $C=\\sqrt2$.",
+          "reviewer": "site-review-e1ikL4kkwcarzhYl3QKd3SrQkMJU5WTrYbAF6q47qeE",
+          "scope": "Original curated target direct-cd13b43c04780a8a72ec17c7 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Setting: $d$ an odd prime, $s,t\\in\\mathbb F_d\\setminus\\{0\\}$ with $s^2+t^2=1$, $U_{s,t}|i,j\\rangle=|si+tj,-ti+sj\\rangle$, and $\\rho\\boxtimes\\sigma=\\mathrm{Tr}_2[U_{s,t}(\\rho\\otimes\\sigma)U_{s,t}^*]$. $S$ is von Neumann entropy (natural log), $D(\\rho\\Vert\\sigma)=\\mathrm{Tr}\\rho(\\log\\rho-\\log\\sigma)$ when $\\mathrm{supp}\\rho\\subseteq\\mathrm{supp}\\sigma$ and $+\\infty$ otherwise. With $\\omega=e^{2\\pi i/d}$, $w(p,q)=\\omega^{-pq/2}Z^pX^q$ and $\\Xi_\\rho(p,q)=\\mathrm{Tr}(\\rho\\,w(-p,-q))$, the mean state is $\\mathcal M(\\rho)=d^{-1}\\sum_{|\\Xi_\\rho(x)|=1}\\Xi_\\rho(x)w(x)$, $R=\\mathrm{rank}\\,\\mathcal M(\\rho)$, $\\mathrm{MG}(\\rho)=1-\\max_{0<|\\Xi_\\rho(x)|<1}|\\Xi_\\rho(x)|$ (0 if the set is empty), $\\lambda=(1-\\mathrm{MG})^2$, $\\delta_q[\\rho]=\\exp(S(\\rho\\boxtimes\\rho)-S(\\rho))$. The expected estimate (58), for $1<\\delta_q[\\rho]\\le C$, reads $D(\\rho\\Vert\\mathcal M(\\rho))\\le\\frac{\\log R}{\\log R-\\log[1+\\lambda(R\\,\\mathrm{Tr}\\rho^2-1)]}\\log C$. Take $d=7$, $s=t=2$ (so $s^2+t^2=8=1$ in $\\mathbb F_7$), $\\rho=\\tfrac12(|0\\rangle\\langle0|+|1\\rangle\\langle1|)$, $C=\\sqrt2$. Then $1<\\delta_q[\\rho]\\le\\sqrt2$; $D(\\rho\\Vert\\mathcal M(\\rho))=\\log(7/2)$; for every $\\ell\\in[0,1]$ the right-hand side of (58) with $\\lambda$ replaced by $\\ell$ is at most $\\tfrac12\\log 7$; and $\\log(7/2)>\\tfrac12\\log7$. Hence (58) fails for this $\\rho$ and $C$."
+        },
+        "dependencies": "Definitions of BGJ (Defs. 6–8, 10); characteristic-function inversion; elementary entropy computations and $\\cos$ evaluation of $|\\Xi_\\rho(p,0)|=|\\cos(\\pi p/7)|$.",
+        "domains": "$d=7$, $s=t=2\\in\\mathbb F_7$; $\\rho$ is the $7\\times7$ complex density matrix $\\frac12(|0\\rangle\\langle0|+|1\\rangle\\langle1|)$; $C=\\sqrt2\\in\\mathbb R$; $\\ell\\in[0,1]\\subset\\mathbb R$.",
+        "evidence": {
+          "audit_sha256": "29287d4e056573f4fcbd611af1bd7ede7375f1ab7ba4ff0f598dc5ad175a8e9f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "59aa10221173b98a46725ef7b08e6d5f2583ce2d644ca9e6acf585352907aa2c"
+        },
+        "nonvacuity": "The statement concerns one explicit state; the note verifies $2^2+2^2=8=1$ in $\\mathbb F_7$, so the parameters are admissible, and computes $\\rho\\boxtimes\\rho=\\frac14|0\\rangle\\langle0|+\\frac12|2\\rangle\\langle2|+\\frac14|4\\rangle\\langle4|$, $\\mathcal M(\\rho)=I_7/7$, $R=7$, $\\lambda=\\cos^2(\\pi/7)$, all denominators positive.",
+        "preparer": "site-publication-c124b3ac8cafdcca06e0d8ea52777ba55d078057",
+        "reviewer": "site-review-e1ikL4kkwcarzhYl3QKd3SrQkMJU5WTrYbAF6q47qeE",
+        "source_sha256": "ae4276eb80e9192ff9c9bc6070edc2bba01f0454e3cc37ac42617432fdb65ef2",
+        "target_digest": "8ef07b5c4bad5507f2c62f94c32d883ed6c238a56cc055e583fc7c7520d3386a"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "c124b3ac8cafdcca06e0d8ea52777ba55d078057",
         "sha256": "ae4276eb80e9192ff9c9bc6070edc2bba01f0454e3cc37ac42617432fdb65ef2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8ef07b5c4bad5507f2c62f94c32d883ed6c238a56cc055e583fc7c7520d3386a"
     }
   }
